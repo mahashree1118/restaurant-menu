@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KM Restaurant</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:black;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav h1{
+color:#ff7b00;
+font-size:28px;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#ff7b00;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1504674900247-0877df9cc836") center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h2{
+font-size:60px;
+background:rgba(0,0,0,0.6);
+padding:10px 20px;
+border-radius:10px;
+}
+
+.hero p{
+margin-top:15px;
+font-size:20px;
+}
+
+.hero button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+background:#ff7b00;
+color:white;
+font-size:18px;
+border-radius:5px;
+cursor:pointer;
+transition:.3s;
+}
+
+.hero button:hover{
+background:#ff5400;
+}
+
+/* MENU SECTION */
+
+.menu{
+padding:80px 50px;
+text-align:center;
+}
+
+.menu h2{
+font-size:40px;
+margin-bottom:40px;
+color:#ff7b00;
+}
+
+.food-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.food-card{
+background:#1c1c1c;
+border-radius:10px;
+overflow:hidden;
+transition:.4s;
+}
+
+.food-card:hover{
+transform:scale(1.05);
+}
+
+.food-card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.food-info{
+padding:20px;
+}
+
+.food-info h3{
+margin-bottom:10px;
+}
+
+.price{
+color:#ff7b00;
+font-weight:bold;
+}
+
+/* ABOUT */
+
+.about{
+padding:80px 50px;
+background:#1c1c1c;
+text-align:center;
+}
+
+.about h2{
+font-size:40px;
+color:#ff7b00;
+margin-bottom:20px;
+}
+
+/* CONTACT */
+
+.contact{
+padding:80px 50px;
+text-align:center;
+}
+
+.contact h2{
+color:#ff7b00;
+font-size:40px;
+margin-bottom:20px;
+}
+
+.contact p{
+margin:10px;
+}
+
+/* FOOTER */
+
+footer{
+background:black;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+<h1>KM Restaurant</h1>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h2>Welcome to KM Restaurant</h2>
+<p>Delicious Food • Great Ambience • Best Taste</p>
+
+<button onclick="document.getElementById('menu').scrollIntoView()">View Menu</button>
+
+</section>
+
+
+<!-- MENU -->
+
+<section class="menu" id="menu">
+
+<h2>Our Popular Dishes</h2>
+
+<div class="food-grid">
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+<div class="food-info">
+<h3>Burger</h3>
+<p>Cheesy grilled burger</p>
+<p class="price">₹120</p>
+</div>
+</div>
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe">
+<div class="food-info">
+<h3>Pizza</h3>
+<p>Italian style pizza</p>
+<p class="price">₹250</p>
+</div>
+</div>
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d">
+<div class="food-info">
+<h3>Chicken Biryani</h3>
+<p>Traditional spicy biryani</p>
+<p class="price">₹180</p>
+</div>
+</div>
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<div class="food-info">
+<h3>French Fries</h3>
+<p>Crispy potato fries</p>
+<p class="price">₹90</p>
+</div>
+</div>
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1497534446932-c925b458314e">
+<div class="food-info">
+<h3>Ice Cream</h3>
+<p>Vanilla dessert</p>
+<p class="price">₹70</p>
+</div>
+</div>
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1544145945-f90425340c7e">
+<div class="food-info">
+<h3>Cold Coffee</h3>
+<p>Chilled coffee drink</p>
+<p class="price">₹110</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<h2>About KM Restaurant</h2>
+
+<p>
+KM Restaurant is a place where taste meets tradition.
+We serve delicious food made with fresh ingredients and
+authentic recipes.
+</p>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p>📍 Location : Jolarpet, Tamil Nadu</p>
+<p>📞 Phone : +91 9876543210</p>
+<p>📧 Email : kmrestaurant@email.com</p>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>© 2026 KM Restaurant | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
